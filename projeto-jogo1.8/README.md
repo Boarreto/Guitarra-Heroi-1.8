@@ -1,3 +1,4 @@
+#🥁 BEM VINDO AO GUITARRA HEROI 🎸
 # Para jogar é necessario ter a extensao python no vscode.
 # COMO JOGAR:
 
@@ -13,3 +14,5 @@
   -   R -> Reinicia a musica
   -   N -> Nova Musica
   -   ESC -> Fecha o jogo
+
+  -   Bom jogo! 🎸 
